@@ -1,0 +1,10 @@
+{
+  "name": "forge-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Forge Recruiting Group website — static site + Vercel serverless apply endpoint",
+  "dependencies": {
+    "formidable": "^3.5.1",
+    "nodemailer": "^9.0.3"
+  }
+}
